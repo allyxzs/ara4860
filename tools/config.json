@@ -1,0 +1,33 @@
+{
+ "n": 4860,
+ "name": "Handmade Footwear Planner",
+ "function": "Local handmade footwear planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ffd6a5",
+ "layout": "rail",
+ "port": 48600,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  18.0,
+  2.25,
+  14.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned handmade shoe projects",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 82 V44 q20 4 30 18 q22 6 46 10 v10 Z\" fill=\"none\" stroke=\"#ffd6a5\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M22 94 h76 M36 56 l10 8 M48 62 l10 8\" stroke=\"#ffd6a5\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
